@@ -1,120 +1,37 @@
 {
   "built_for": "maya",
-  "items": [
-    {
-      "id": "pricing-change-bolt-pricing-free",
-      "source_ids": [
-        "change-bolt-pricing-free"
-      ],
-      "confidence": 0.9,
-      "confidence_label": "confirmed: seen on Bolt's own pricing page",
-      "action": "can't tell yet: compare with our own pricing before 11:00",
-      "why": "Still cheaper than us on Bolt's free plan? Can't compare: Brightloop's own-pricing tab is empty, so no Brightloop price is used. Bolt's free plan shows $0/month. Should we respond? Can't tell yet: there is no comparison with our own pricing. It changes what Bolt's free plan includes, and trials upgrade from the free plan. Before 11:00, compare it with the own-pricing tab, then decide.",
-      "cta": "Open https://bolt.new/pricing and check the Bolt price before the 11:00 leadership meeting.",
-      "competitor": "Bolt",
-      "page": "pricing",
-      "what_changed": "Bolt's free plan limits on the pricing page: \"1M tokens/month to try Bolt; Unlimited databases\" is now \"300K tokens daily limit; 1M tokens per month; Unlimited databases\".",
-      "before": "1M tokens/month to try Bolt; Unlimited databases",
-      "after": "300K tokens daily limit; 1M tokens per month; Unlimited databases",
-      "link": "https://bolt.new/pricing",
-      "notes": "Source: https://bolt.new/pricing. Compared with the snapshot of 2026-11-23T18:37:28.931Z. Changed lines: free plan.",
-      "brightloop_comparison": "Can't compare: Brightloop's own-pricing tab is empty, so no Brightloop price is used. Bolt's free plan shows $0/month.",
-      "week": "2026-W49"
-    },
-    {
-      "id": "pricing-change-bolt-pricing-pro",
-      "source_ids": [
-        "change-bolt-pricing-pro"
-      ],
-      "confidence": 0.9,
-      "confidence_label": "confirmed: seen on Bolt's own pricing page",
-      "action": "can't tell yet: compare with our own pricing before 11:00",
-      "why": "Still cheaper than us on Bolt Pro? Can't compare: Brightloop's own-pricing tab is empty, so no Brightloop price is used. Bolt Pro shows $25/month, billed monthly. Should we respond? Can't tell yet: there is no comparison with our own pricing. Pro is Bolt's lowest paid tier, the one most of our trials compare against. Before 11:00, compare it with the own-pricing tab, then decide.",
-      "cta": "Open https://bolt.new/pricing and check the Bolt price before the 11:00 leadership meeting.",
-      "competitor": "Bolt",
-      "page": "pricing",
-      "what_changed": "Bolt Pro limits on the pricing page: \"10M tokens/month, rollover included\" is now \"Unlimited databases\".",
-      "before": "10M tokens/month, rollover included",
-      "after": "Unlimited databases",
-      "link": "https://bolt.new/pricing",
-      "notes": "Source: https://bolt.new/pricing. Compared with the snapshot of 2026-11-23T18:37:28.931Z. Changed lines: limit.",
-      "brightloop_comparison": "Can't compare: Brightloop's own-pricing tab is empty, so no Brightloop price is used. Bolt Pro shows $25/month, billed monthly.",
-      "week": "2026-W49"
-    },
-    {
-      "id": "pricing-change-bolt-pricing-enterprise",
-      "source_ids": [
-        "change-bolt-pricing-enterprise"
-      ],
-      "confidence": 0.9,
-      "confidence_label": "confirmed: seen on Bolt's own pricing page",
-      "action": "watch 2 weeks",
-      "why": "Still cheaper than us on Bolt Enterprise? Can't compare: Brightloop's own-pricing tab is empty, so no Brightloop price is used. Bolt Enterprise shows Custom. Should we respond? Not yet: Enterprise is above Bolt's lowest paid tier, so few of our trials are affected. What would change the answer: Bolt making the same change on its lowest paid tier or its free plan.",
-      "cta": "Open https://bolt.new/pricing and check the Bolt price before the 11:00 leadership meeting.",
-      "competitor": "Bolt",
-      "page": "pricing",
-      "what_changed": "Bolt Enterprise limits on the pricing page: no longer shows \"Unlimited tokens, priced by consumption\".",
-      "before": "Unlimited tokens, priced by consumption",
-      "after": null,
-      "link": "https://bolt.new/pricing",
-      "notes": "Source: https://bolt.new/pricing. Compared with the snapshot of 2026-11-23T18:37:28.931Z. Changed lines: limit.",
-      "brightloop_comparison": "Can't compare: Brightloop's own-pricing tab is empty, so no Brightloop price is used. Bolt Enterprise shows Custom.",
-      "week": "2026-W49"
-    },
-    {
-      "id": "pricing-change-bolt-pricing",
-      "source_ids": [
-        "change-bolt-pricing"
-      ],
-      "confidence": 0.9,
-      "confidence_label": "unconfirmed, possible promo: the source is the competitor's own pricing page",
-      "action": "watch 1 week",
-      "why": "Still cheaper than us on the Bolt plan that changed? Can't compare: Brightloop's own-pricing tab is empty, so no Brightloop price is used. Bolt's current price is on https://bolt.new/pricing. Should we respond? Not yet: this may be a promotion (a percentage) and the rules cannot tell. What would change the answer: the check showing a real list-price change on Bolt.",
-      "cta": "Check still needed before the 11:00 leadership meeting: check on https://bolt.new/pricing whether the percentage is a discount on the list price or a new list price; compare with last week's price (the Wayback Machine, or next Monday's run). Until then, tell leadership \"I'm checking\".",
-      "competitor": "Bolt",
-      "page": "pricing",
-      "what_changed": "Bolt's pricing page: \"SAVE UP TO 28%\" is now \"Save up to 28%\".",
-      "before": "SAVE UP TO 28%",
-      "after": "Save up to 28% (possible promo, unconfirmed)",
-      "link": "https://bolt.new/pricing",
-      "notes": "Source: https://bolt.new/pricing. Compared with the snapshot of 2026-11-23T18:37:28.931Z. Changed lines: promotion marker. Unconfirmed, possible promo (a percentage): not reported as a list-price change until checked.",
-      "brightloop_comparison": "Can't compare: Brightloop's own-pricing tab is empty, so no Brightloop price is used. Bolt's current price is on https://bolt.new/pricing.",
-      "week": "2026-W49"
-    }
-  ],
+  "items": [],
   "skipped": [
     {
       "id": "copy-lovable-pricing",
-      "reason": "pricing page copy, no action: 26 changed lines since the snapshot of 2026-11-23T18:37:00.717Z"
+      "reason": "pricing page copy, no action: 4 changed lines since the snapshot of 2026-11-30T19:37:32.663Z"
     },
     {
       "id": "copy-lovable-homepage",
-      "reason": "homepage copy, no action: 100 changed lines since the snapshot of 2026-11-23T18:37:11.865Z"
+      "reason": "homepage copy, no action: 6 changed lines since the snapshot of 2026-11-30T19:37:43.841Z"
     },
     {
       "id": "unchanged-replit-pricing",
-      "reason": "nothing moved: Replit's pricing page is the same as in the snapshot of 2026-11-23T18:37:14.630Z"
+      "reason": "nothing moved: Replit's pricing page is the same as in the snapshot of 2026-11-30T19:37:47.171Z"
     },
     {
       "id": "copy-replit-homepage",
-      "reason": "homepage copy, no action: 6 changed lines since the snapshot of 2026-11-23T18:37:17.681Z"
-    },
-    {
-      "id": "copy-bolt-pricing",
-      "reason": "pricing page copy, no action: 87 changed lines since the snapshot of 2026-11-23T18:37:28.931Z"
+      "reason": "homepage copy, no action: 6 changed lines since the snapshot of 2026-11-30T19:37:51.181Z"
     },
     {
       "id": "copy-bolt-homepage",
-      "reason": "homepage copy, no action: 2 changed lines since the snapshot of 2026-11-23T18:37:40.054Z"
+      "reason": "homepage copy, no action: 2 changed lines since the snapshot of 2026-11-30T19:38:14.042Z"
     }
   ],
   "run": {
-    "started_at": "2026-11-30T19:38:15.031Z",
+    "started_at": "2026-12-07T20:03:14.556Z",
     "cost_usd": 0,
-    "errors": []
+    "errors": [
+      "https://bolt.new/pricing: page structure changed, check by hand; a plan's name is still on the page but its price can no longer be read with it, so no change was reported"
+    ]
   },
   "slack": {
-    "line": "pricing watch for 11:00: 4 pricing changes flagged (Bolt), 1 still unconfirmed, 2 for your call before 11:00, can't tell yet without our own pricing. details: https://docs.google.com/spreadsheets/d/1HXgiG-YdpvyPeCEomQ_hPWTGilRTM9jP4e01DB9M5Os/edit",
+    "line": "pricing watch for 11:00: nothing to report, but the run hit one problem, so this is not the all-clear. details: https://docs.google.com/spreadsheets/d/1HXgiG-YdpvyPeCEomQ_hPWTGilRTM9jP4e01DB9M5Os/edit",
     "status": "posted"
   }
 }
