@@ -1,37 +1,60 @@
 {
   "built_for": "maya",
-  "items": [],
+  "items": [
+    {
+      "id": "pricing-change-bolt-pricing-teams",
+      "source_ids": [
+        "change-bolt-pricing-teams"
+      ],
+      "confidence": 0.9,
+      "confidence_label": "confirmed: seen on Bolt's own pricing page",
+      "action": "watch 2 weeks",
+      "why": "Still cheaper than us on Bolt Teams? Can't compare: Brightloop's own-pricing tab is empty, so no Brightloop price is used. Bolt Teams now shows $30/month. Should we respond? Not yet: Teams is above Bolt's lowest paid tier, so few of our trials are affected. What would change the answer: Bolt making the same change on its lowest paid tier or its free plan.",
+      "cta": "Open https://bolt.new/pricing and check the Bolt price before the 11:00 leadership meeting.",
+      "competitor": "Bolt",
+      "page": "pricing",
+      "what_changed": "Bolt Teams price on the pricing page changed from $30/month to $30/month.",
+      "before": "$30/month, per member, billed monthly",
+      "after": "$30/month, per paid seat, billed monthly",
+      "link": "https://bolt.new/pricing",
+      "notes": "Source: https://bolt.new/pricing. Compared with the snapshot of 2026-11-30T19:38:02.643Z. Changed lines: price.",
+      "brightloop_comparison": "Can't compare: Brightloop's own-pricing tab is empty, so no Brightloop price is used. Bolt Teams now shows $30/month.",
+      "week": "2026-W51"
+    }
+  ],
   "skipped": [
     {
       "id": "copy-lovable-pricing",
-      "reason": "pricing page copy, no action: 4 changed lines since the snapshot of 2026-11-30T19:37:32.663Z"
+      "reason": "pricing page copy, no action: 2 changed lines since the snapshot of 2026-12-07T20:02:34.529Z"
     },
     {
       "id": "copy-lovable-homepage",
-      "reason": "homepage copy, no action: 6 changed lines since the snapshot of 2026-11-30T19:37:43.841Z"
+      "reason": "homepage copy, no action: 2 changed lines since the snapshot of 2026-12-07T20:02:45.786Z"
     },
     {
-      "id": "unchanged-replit-pricing",
-      "reason": "nothing moved: Replit's pricing page is the same as in the snapshot of 2026-11-30T19:37:47.171Z"
+      "id": "copy-replit-pricing",
+      "reason": "pricing page copy, no action: 2 changed lines since the snapshot of 2026-12-07T20:02:48.131Z"
     },
     {
       "id": "copy-replit-homepage",
-      "reason": "homepage copy, no action: 6 changed lines since the snapshot of 2026-11-30T19:37:51.181Z"
+      "reason": "homepage copy, no action: 7 changed lines since the snapshot of 2026-12-07T20:02:50.611Z"
+    },
+    {
+      "id": "copy-bolt-pricing",
+      "reason": "pricing page copy, no action: 3 changed lines since the snapshot of 2026-11-30T19:38:02.643Z"
     },
     {
       "id": "copy-bolt-homepage",
-      "reason": "homepage copy, no action: 2 changed lines since the snapshot of 2026-11-30T19:38:14.042Z"
+      "reason": "homepage copy, no action: 2 changed lines since the snapshot of 2026-12-07T20:03:13.446Z"
     }
   ],
   "run": {
-    "started_at": "2026-12-07T20:03:14.556Z",
+    "started_at": "2026-12-15T02:27:11.489Z",
     "cost_usd": 0,
-    "errors": [
-      "https://bolt.new/pricing: page structure changed, check by hand; a plan's name is still on the page but its price can no longer be read with it, so no change was reported"
-    ]
+    "errors": []
   },
   "slack": {
-    "line": "pricing watch for 11:00: nothing to report, but the run hit one problem, so this is not the all-clear. details: https://docs.google.com/spreadsheets/d/1HXgiG-YdpvyPeCEomQ_hPWTGilRTM9jP4e01DB9M5Os/edit",
+    "line": "pricing watch for 11:00: one pricing change flagged (Bolt), no response needed yet. details: https://docs.google.com/spreadsheets/d/1HXgiG-YdpvyPeCEomQ_hPWTGilRTM9jP4e01DB9M5Os/edit",
     "status": "posted"
   }
 }
